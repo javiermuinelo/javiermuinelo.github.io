@@ -1,0 +1,151 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --ink: #202327;
+  --emphasis: #3d4043;
+  --muted: #565f69;
+  --link: #1756a4;
+  --line: #d7dce2;
+  --selection: #dbeaff;
+  font: 106.25%/1.6 system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #17191c;
+    --ink: #e6e8eb;
+    --emphasis: #cbcdd0;
+    --muted: #b2bac4;
+    --link: #94c2ff;
+    --line: #41474f;
+    --selection: #234873;
+  }
+}
+
+body {
+  max-width: 40rem;
+  margin: clamp(2rem, 8vh, 5rem) auto 5rem;
+  padding: 0 1.15rem;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+::selection { background: var(--selection); }
+a, summary { color: var(--link); text-underline-offset: 0.16em; }
+a:hover, summary:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+:target { scroll-margin-top: 1.5rem; }
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(1.55rem, 4vw, 1.9rem); }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 1em 0; }
+time, .byline { color: var(--muted); font-size: 0.9rem; }
+time { white-space: nowrap; }
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.9rem, 4vw, 1.8rem);
+}
+
+.profile p { margin: 0.4rem 0 0; }
+.profile nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.75rem; }
+.portrait {
+  flex: none;
+  width: min(30%, 10.5rem);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 0.4rem;
+}
+
+/* Keep Javier and the laptop in frame while trimming the top of the cabinet. */
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom left;
+  transform: scale(1.35);
+  transform-origin: bottom left;
+}
+
+.writing, .publications, footer {
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+}
+
+.writing article {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.35rem 1rem;
+  margin-top: 1.25rem;
+}
+
+.writing h3, .publications h3 { font-weight: 600; line-height: 1.4; }
+.writing p { flex-basis: 100%; margin: 0; }
+.publications h3 { margin-top: 1.25rem; }
+.publications p { margin: 0.2rem 0 0; color: var(--muted); font-size: 0.9rem; }
+
+.post-header h1 { margin-top: 1.3rem; }
+.byline { margin: 0.5rem 0 1.4rem; }
+.byline a { color: inherit; }
+summary { cursor: pointer; width: fit-content; }
+details { margin-bottom: 1.5rem; }
+details nav { margin-top: 0.6rem; font-size: 0.95rem; }
+details a { display: block; padding-block: 0.18rem; }
+details .subsection { margin-left: 1.3rem; }
+
+.prose { font: 1.12rem/1.65 Georgia, 'Times New Roman', serif; }
+/* Georgia often has only regular and bold, so soften the contrast as well. */
+.prose :is(p, li) > strong {
+  font-size: 0.97em;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--emphasis);
+}
+.prose h2 { margin-top: 2.4rem; }
+.prose h3 { margin-top: 2rem; }
+.prose li + li { margin-top: 0.65em; }
+.prose ul, .prose ol { padding-left: 1.35em; }
+.prose li ul { margin-top: 0.5em; }
+.prose pre { overflow-x: auto; }
+.prose img { display: block; max-width: 100%; height: auto; }
+figure { margin: 2rem 0; }
+figure a { display: block; cursor: zoom-in; }
+figcaption { margin-top: 0.6rem; color: var(--muted); font: 0.9rem/1.5 system-ui, sans-serif; }
+footer { display: flex; justify-content: space-between; }
+
+@media (min-width: 52rem) {
+  figure a { margin-inline: -4rem; }
+}
+
+@media (max-width: 37rem) {
+  .profile { align-items: flex-start; font-size: 0.95rem; }
+  .profile h1 { font-size: 1.4rem; }
+  .profile nav { gap: 0.2rem 0.8rem; }
+  .writing h3 { flex-basis: 100%; }
+  .prose { font-size: 1.06rem; }
+}
+
+@media print {
+  :root { color-scheme: light; --paper: white; --ink: black; --emphasis: #333; --muted: #444; --link: black; }
+  body { max-width: none; margin: 0; padding: 0; }
+  .post-header > a, details, footer { display: none; }
+  .prose { font-size: 11pt; }
+  figure { break-inside: avoid; }
+  figure a { margin: 0; }
+  h2, h3 { break-after: avoid; }
+}

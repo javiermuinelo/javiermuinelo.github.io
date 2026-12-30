@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1252" height="743" viewBox="-26 -26 1252 743" role="img" aria-labelledby="title description">
+<title id="title">Figure 3 - AI swarms</title>
+<desc id="description">Researchers coordinate a swarm of AI agents on literature, experiments and analysis. A separate swarm checks citations, methods and disclosures. Authors revise the paper or refer open questions to human reviewers. If the reviewers approve, another institution can try to reproduce the result.</desc>
+<rect x="-26" y="-26" width="100%" height="100%" fill="white"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Helvetica,Arial,sans-serif">
+<circle cx="21" cy="21" r="21" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+<text x="21" y="30.54" fill="#FFFFFF" text-anchor="middle" font-size="29">1</text>
+<text x="60" y="33.11" fill="#182C3B" text-anchor="start" font-size="34">Research swarm</text>
+<circle cx="721" cy="21" r="21" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+<text x="721" y="30.54" fill="#FFFFFF" text-anchor="middle" font-size="29">2</text>
+<text x="760" y="33.11" fill="#182C3B" text-anchor="start" font-size="34">Validation swarm</text>
+<polyline points="240,120 280,120 335,181" stroke="#89A5AE" stroke-width="2.6" fill="none"/>
+<polyline points="960,120 920,120 865,181" stroke="#89A5AE" stroke-width="2.6" fill="none"/>
+<polyline points="240,224 280,224 335,224" stroke="#89A5AE" stroke-width="2.6" fill="none"/>
+<polyline points="960,224 920,224 865,224" stroke="#89A5AE" stroke-width="2.6" fill="none"/>
+<polyline points="240,328 280,328 335,267" stroke="#89A5AE" stroke-width="2.6" fill="none"/>
+<polyline points="960,328 920,328 865,267" stroke="#89A5AE" stroke-width="2.6" fill="none"/>
+<polyline points="183,108 198,143" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183,108 209,86" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="198,143 232,120" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183,108 232,120" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="209,86 232,120" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="209,86 255,98" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="232,120 255,98" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183.0,97.5 192.09,102.75 192.09,113.25 183.0,118.5 173.91,113.25 173.91,102.75 183.0,97.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<polyline points="198.0,132.5 207.09,137.75 207.09,148.25 198.0,153.5 188.91,148.25 188.91,137.75 198.0,132.5" stroke="#006E73" stroke-width="2.7" fill="#A5DCD4"/>
+<polyline points="209.0,75.5 218.09,80.75 218.09,91.25 209.0,96.5 199.91,91.25 199.91,80.75 209.0,75.5" stroke="#006E73" stroke-width="2.7" fill="#FFFFFF"/>
+<polyline points="232.0,108.0 242.39,114.0 242.39,126.0 232.0,132.0 221.61,126.0 221.61,114.0 232.0,108.0" stroke="#006E73" stroke-width="2.7" fill="#006E73"/>
+<polyline points="255.0,87.5 264.09,92.75 264.09,103.25 255.0,108.5 245.91,103.25 245.91,92.75 255.0,87.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<text x="147" y="123.79" fill="#182C3B" text-anchor="end" font-size="26">Literature</text>
+<polyline points="1017,108 1002,143" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017,108 991,86" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1002,143 968,120" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017,108 968,120" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="991,86 968,120" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="991,86 945,98" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="968,120 945,98" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017.0,97.5 1026.09,102.75 1026.09,113.25 1017.0,118.5 1007.91,113.25 1007.91,102.75 1017.0,97.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<polyline points="1002.0,132.5 1011.09,137.75 1011.09,148.25 1002.0,153.5 992.91,148.25 992.91,137.75 1002.0,132.5" stroke="#006E73" stroke-width="2.7" fill="#A5DCD4"/>
+<polyline points="991.0,75.5 1000.09,80.75 1000.09,91.25 991.0,96.5 981.91,91.25 981.91,80.75 991.0,75.5" stroke="#006E73" stroke-width="2.7" fill="#FFFFFF"/>
+<polyline points="968.0,108.0 978.39,114.0 978.39,126.0 968.0,132.0 957.61,126.0 957.61,114.0 968.0,108.0" stroke="#006E73" stroke-width="2.7" fill="#006E73"/>
+<polyline points="945.0,87.5 954.09,92.75 954.09,103.25 945.0,108.5 935.91,103.25 935.91,92.75 945.0,87.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<text x="1055" y="123.79" fill="#182C3B" text-anchor="start" font-size="26">Citations</text>
+<polyline points="183,212 198,247" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183,212 209,190" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="198,247 232,224" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183,212 232,224" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="209,190 232,224" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="209,190 255,202" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="232,224 255,202" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183.0,201.5 192.09,206.75 192.09,217.25 183.0,222.5 173.91,217.25 173.91,206.75 183.0,201.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<polyline points="198.0,236.5 207.09,241.75 207.09,252.25 198.0,257.5 188.91,252.25 188.91,241.75 198.0,236.5" stroke="#006E73" stroke-width="2.7" fill="#A5DCD4"/>
+<polyline points="209.0,179.5 218.09,184.75 218.09,195.25 209.0,200.5 199.91,195.25 199.91,184.75 209.0,179.5" stroke="#006E73" stroke-width="2.7" fill="#FFFFFF"/>
+<polyline points="232.0,212.0 242.39,218.0 242.39,230.0 232.0,236.0 221.61,230.0 221.61,218.0 232.0,212.0" stroke="#006E73" stroke-width="2.7" fill="#006E73"/>
+<polyline points="255.0,191.5 264.09,196.75 264.09,207.25 255.0,212.5 245.91,207.25 245.91,196.75 255.0,191.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<text x="147" y="227.79" fill="#182C3B" text-anchor="end" font-size="26">Experiments</text>
+<polyline points="1017,212 1002,247" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017,212 991,190" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1002,247 968,224" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017,212 968,224" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="991,190 968,224" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="991,190 945,202" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="968,224 945,202" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017.0,201.5 1026.09,206.75 1026.09,217.25 1017.0,222.5 1007.91,217.25 1007.91,206.75 1017.0,201.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<polyline points="1002.0,236.5 1011.09,241.75 1011.09,252.25 1002.0,257.5 992.91,252.25 992.91,241.75 1002.0,236.5" stroke="#006E73" stroke-width="2.7" fill="#A5DCD4"/>
+<polyline points="991.0,179.5 1000.09,184.75 1000.09,195.25 991.0,200.5 981.91,195.25 981.91,184.75 991.0,179.5" stroke="#006E73" stroke-width="2.7" fill="#FFFFFF"/>
+<polyline points="968.0,212.0 978.39,218.0 978.39,230.0 968.0,236.0 957.61,230.0 957.61,218.0 968.0,212.0" stroke="#006E73" stroke-width="2.7" fill="#006E73"/>
+<polyline points="945.0,191.5 954.09,196.75 954.09,207.25 945.0,212.5 935.91,207.25 935.91,196.75 945.0,191.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<text x="1055" y="227.79" fill="#182C3B" text-anchor="start" font-size="26">Methods</text>
+<polyline points="183,316 198,351" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183,316 209,294" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="198,351 232,328" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183,316 232,328" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="209,294 232,328" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="209,294 255,306" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="232,328 255,306" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="183.0,305.5 192.09,310.75 192.09,321.25 183.0,326.5 173.91,321.25 173.91,310.75 183.0,305.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<polyline points="198.0,340.5 207.09,345.75 207.09,356.25 198.0,361.5 188.91,356.25 188.91,345.75 198.0,340.5" stroke="#006E73" stroke-width="2.7" fill="#A5DCD4"/>
+<polyline points="209.0,283.5 218.09,288.75 218.09,299.25 209.0,304.5 199.91,299.25 199.91,288.75 209.0,283.5" stroke="#006E73" stroke-width="2.7" fill="#FFFFFF"/>
+<polyline points="232.0,316.0 242.39,322.0 242.39,334.0 232.0,340.0 221.61,334.0 221.61,322.0 232.0,316.0" stroke="#006E73" stroke-width="2.7" fill="#006E73"/>
+<polyline points="255.0,295.5 264.09,300.75 264.09,311.25 255.0,316.5 245.91,311.25 245.91,300.75 255.0,295.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<text x="147" y="331.79" fill="#182C3B" text-anchor="end" font-size="26">Analysis</text>
+<polyline points="1017,316 1002,351" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017,316 991,294" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1002,351 968,328" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017,316 968,328" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="991,294 968,328" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="991,294 945,306" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="968,328 945,306" stroke="#89A5AE" stroke-width="2.5" fill="none"/>
+<polyline points="1017.0,305.5 1026.09,310.75 1026.09,321.25 1017.0,326.5 1007.91,321.25 1007.91,310.75 1017.0,305.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<polyline points="1002.0,340.5 1011.09,345.75 1011.09,356.25 1002.0,361.5 992.91,356.25 992.91,345.75 1002.0,340.5" stroke="#006E73" stroke-width="2.7" fill="#A5DCD4"/>
+<polyline points="991.0,283.5 1000.09,288.75 1000.09,299.25 991.0,304.5 981.91,299.25 981.91,288.75 991.0,283.5" stroke="#006E73" stroke-width="2.7" fill="#FFFFFF"/>
+<polyline points="968.0,316.0 978.39,322.0 978.39,334.0 968.0,340.0 957.61,334.0 957.61,322.0 968.0,316.0" stroke="#006E73" stroke-width="2.7" fill="#006E73"/>
+<polyline points="945.0,295.5 954.09,300.75 954.09,311.25 945.0,316.5 935.91,311.25 935.91,300.75 945.0,295.5" stroke="#006E73" stroke-width="2.7" fill="#DDF3EF"/>
+<text x="1055" y="331.79" fill="#182C3B" text-anchor="start" font-size="26">Disclosures</text>
+<circle cx="369" cy="200" r="16" stroke="#182C3B" stroke-width="3.7" fill="#FFFFFF"/>
+<polyline points="339,255 339,247 340,240 344,233 351,228 360,225 369,224 378,225 387,228 394,233 398,240 399,247 399,255 339,255" stroke="#182C3B" stroke-width="3.6" fill="#FFFFFF"/>
+<polyline points="392.5,194.5 440.5,194.5 455.5,209.5 455.5,275.5 392.5,275.5 392.5,194.5" stroke="#182C3B" stroke-width="3.6" fill="#FFFFFF"/>
+<polyline points="440.5,194.5 440.5,209.5 455.5,209.5 440.5,194.5" stroke="#182C3B" stroke-width="3.6" fill="#DDF3EF"/>
+<polyline points="405,215 423,215" stroke="#425563" stroke-width="2.6" fill="none"/>
+<polyline points="405,227 438,227" stroke="#425563" stroke-width="2.6" fill="none"/>
+<polyline points="405,239 438,239" stroke="#425563" stroke-width="2.6" fill="none"/>
+<polyline points="405,251 428,251" stroke="#425563" stroke-width="2.6" fill="none"/>
+<text x="398" y="319.62" fill="#182C3B" text-anchor="middle" font-size="28">Authors</text>
+<polyline points="757.0,162.0 825.0,162.0 847.0,184.0 847.0,278.0 757.0,278.0 757.0,162.0" stroke="#182C3B" stroke-width="3.6" fill="#FFFFFF"/>
+<polyline points="825.0,162.0 825.0,184.0 847.0,184.0 825.0,162.0" stroke="#182C3B" stroke-width="3.6" fill="#DDF3EF"/>
+<polyline points="774,182 802,182" stroke="#182C3B" stroke-width="2.6" fill="none"/>
+<polyline points="774,191 811,191" stroke="#182C3B" stroke-width="2.6" fill="none"/>
+<polyline points="774,216 778,220 786,211" stroke="#006E73" stroke-width="3.8" fill="none"/>
+<polyline points="798,216 828,216" stroke="#425563" stroke-width="2.7" fill="none"/>
+<polyline points="774,236 778,240 786,231" stroke="#006E73" stroke-width="3.8" fill="none"/>
+<polyline points="798,236 828,236" stroke="#425563" stroke-width="2.7" fill="none"/>
+<circle cx="780" cy="256" r="5" stroke="#006E73" stroke-width="2.8" fill="#DDF3EF"/>
+<polyline points="798,256 817,256" stroke="#425563" stroke-width="2.7" fill="none"/>
+<text x="802" y="319.62" fill="#182C3B" text-anchor="middle" font-size="28">Report</text>
+<text x="600" y="173.79" fill="#182C3B" text-anchor="middle" font-size="26">Paper and data</text>
+<polyline points="476,192 724,192" stroke="#182C3B" stroke-width="3.4" fill="none"/>
+<polyline points="701.8945361439307,201.3460402154076 724,192 701.8945361439307,182.6539597845924" stroke="#182C3B" stroke-width="3.4" fill="none"/>
+<polyline points="724,248 476,248" stroke="#006E73" stroke-width="3.4" fill="none"/>
+<polyline points="498.10546385606926,238.6539597845924 476,248 498.10546385606926,257.3460402154076" stroke="#006E73" stroke-width="3.4" fill="none"/>
+<text x="600" y="286.79" fill="#006E73" text-anchor="middle" font-size="26">Feedback</text>
+<polyline points="809,343 809,464" stroke="#182C3B" stroke-width="3.4" fill="none"/>
+<polyline points="799.6539597845924,441.89453614393074 809,464 818.3460402154076,441.89453614393074" stroke="#182C3B" stroke-width="3.4" fill="none"/>
+<text x="831" y="396.79" fill="#182C3B" text-anchor="start" font-size="26">Initial status</text>
+<text x="831" y="426.69" fill="#182C3B" text-anchor="start" font-size="26">and findings</text>
+<polyline points="398,343 398,413 741,413 741,464" stroke="#006E73" stroke-width="3.4" fill="none"/>
+<polyline points="733.4530725260583,446.1498379362241 741,464 748.5469274739417,446.1498379362241" stroke="#006E73" stroke-width="3.4" fill="none"/>
+<text x="567" y="393.79" fill="#006E73" text-anchor="middle" font-size="26">Defer open questions</text>
+<circle cx="21" cy="523" r="21" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+<text x="21" y="532.53" fill="#FFFFFF" text-anchor="middle" font-size="29">4</text>
+<text x="60" y="535.11" fill="#182C3B" text-anchor="start" font-size="34">Independent reproduction</text>
+<circle cx="721" cy="523" r="21" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+<text x="721" y="532.53" fill="#FFFFFF" text-anchor="middle" font-size="29">3</text>
+<text x="760" y="535.11" fill="#182C3B" text-anchor="start" font-size="34">Human review</text>
+<g transform="translate(73 629) scale(0.87)">
+<polyline points="-64.0,-64.0 1.0,-64.0 20.0,-45.0 20.0,34.0 -64.0,34.0 -64.0,-64.0" stroke="#182C3B" stroke-width="3.6" fill="#F0F5F6"/>
+<polyline points="1.0,-64.0 1.0,-45.0 20.0,-45.0 1.0,-64.0" stroke="#182C3B" stroke-width="3.6" fill="#DDF3EF"/>
+<polyline points="-50,-45 -14,-45" stroke="#425563" stroke-width="2.6" fill="none"/>
+<polyline points="-50.3,-16.38 -50.3,18.2 5.210000000000001,18.2" stroke="#425563" stroke-width="2.4" fill="none"/>
+<polyline points="-43.019999999999996,9.1 -29.37,-2.73 -16.63,1.82 -1.1600000000000001,-12.74" stroke="#425563" stroke-width="3" fill="none"/>
+<circle cx="-43.019999999999996" cy="9.1" r="3.8" stroke="#425563" stroke-width="1" fill="#425563"/>
+<circle cx="-29.37" cy="-2.73" r="3.8" stroke="#425563" stroke-width="1" fill="#425563"/>
+<circle cx="-16.63" cy="1.82" r="3.8" stroke="#425563" stroke-width="1" fill="#425563"/>
+<circle cx="-1.1600000000000001" cy="-12.74" r="3.8" stroke="#425563" stroke-width="1" fill="#425563"/>
+<polyline points="-20.0,-34.0 45.0,-34.0 64.0,-15.0 64.0,64.0 -20.0,64.0 -20.0,-34.0" stroke="#182C3B" stroke-width="3.6" fill="#FFFFFF"/>
+<polyline points="45.0,-34.0 45.0,-15.0 64.0,-15.0 45.0,-34.0" stroke="#182C3B" stroke-width="3.6" fill="#DDF3EF"/>
+<polyline points="-6,-14 30,-14" stroke="#182C3B" stroke-width="2.6" fill="none"/>
+<polyline points="-5.300000000000001,11.620000000000001 -5.300000000000001,46.2 50.21,46.2" stroke="#425563" stroke-width="2.4" fill="none"/>
+<polyline points="1.9800000000000004,37.1 15.629999999999999,25.27 28.37,29.82 43.84,15.26" stroke="#006E73" stroke-width="3" fill="none"/>
+<circle cx="1.9800000000000004" cy="37.1" r="3.8" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+<circle cx="15.629999999999999" cy="25.27" r="3.8" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+<circle cx="28.37" cy="29.82" r="3.8" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+<circle cx="43.84" cy="15.26" r="3.8" stroke="#006E73" stroke-width="1" fill="#006E73"/>
+</g>
+<text x="153" y="606.71" fill="#425563" text-anchor="start" font-size="27">Another institution</text>
+<text x="153" y="637.75" fill="#425563" text-anchor="start" font-size="27">tests the result using</text>
+<text x="153" y="668.8" fill="#425563" text-anchor="start" font-size="27">the shared data.</text>
+<g transform="translate(783 629) scale(0.87)">
+<polyline points="-38,-65 38,-65 38,-20 10,-20 -6,-5 -6,-20 -38,-20 -38,-65" stroke="#182C3B" stroke-width="3.6" fill="#DDF3EF"/>
+<polyline points="-22,-48 22,-48" stroke="#006E73" stroke-width="2.6" fill="none"/>
+<polyline points="-22,-37 8,-37" stroke="#006E73" stroke-width="2.6" fill="none"/>
+<circle cx="-40" cy="8" r="16" stroke="#182C3B" stroke-width="3.7" fill="#FFFFFF"/>
+<polyline points="-70,63 -70,55 -69,48 -65,41 -58,36 -49,33 -40,32 -31,33 -22,36 -15,41 -11,48 -10,55 -10,63 -70,63" stroke="#182C3B" stroke-width="3.6" fill="#FFFFFF"/>
+<circle cx="40" cy="8" r="16" stroke="#182C3B" stroke-width="3.7" fill="#FFFFFF"/>
+<polyline points="10,63 10,55 11,48 15,41 22,36 31,33 40,32 49,33 58,36 65,41 69,48 70,55 70,63 10,63" stroke="#182C3B" stroke-width="3.6" fill="#FFFFFF"/>
+</g>
+<text x="867" y="606.71" fill="#425563" text-anchor="start" font-size="27">Reviewers resolve</text>
+<text x="867" y="637.75" fill="#425563" text-anchor="start" font-size="27">open questions and</text>
+<text x="867" y="668.8" fill="#425563" text-anchor="start" font-size="27">judge the claim.</text>
+<polyline points="667,622 470,622" stroke="#006E73" stroke-width="3.5" fill="none"/>
+<polyline points="492.10546385606926,612.6539597845924 470,622 492.10546385606926,631.3460402154076" stroke="#006E73" stroke-width="3.5" fill="none"/>
+<text x="569" y="600.79" fill="#006E73" text-anchor="middle" font-size="26">If approved</text>
+</g>
+</svg>

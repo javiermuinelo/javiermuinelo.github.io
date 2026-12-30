@@ -1,0 +1,44 @@
+---
+import { getCollection } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import { author, bio, dateFormat } from '../site';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime(),
+);
+---
+<Page description={`Writing and publications by ${author}.`}>
+  <header class="profile">
+    <a class="portrait" href="/javier.webp" aria-label="Open larger photo of Javier">
+      <img src="/javier.webp" width="1080" height="1440" alt={author} />
+    </a>
+    <div>
+      <h1>{author}</h1>
+      <p>{bio}</p>
+      <nav aria-label="Profile links">
+        <a href="mailto:j.muinelo@agroturn.nl">j.muinelo@agroturn.nl</a>
+        <a href="https://kasmate.io/">kasmate.io</a>
+        <a href="https://smart-path.io/">smart-path.io</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="writing">
+    <h2>Writing</h2>
+    {posts.map(({ id, data }) => (
+      <article>
+        <h3><a href={`/${id}/`}>{data.title}</a></h3>
+        <time datetime={data.pubDate.toISOString().slice(0, 10)}>{dateFormat.format(data.pubDate)}</time>
+        <p>{data.description}</p>
+      </article>
+    ))}
+  </section>
+
+  <section class="publications" id="publications">
+    <h2>Publications</h2>
+    <h3>
+      <a href="https://proceedings.mlr.press/v267/goktepe25a.html">EcoMapper: Generative Modeling for Climate-Aware Satellite Imagery</a>
+    </h3>
+    <p>International Conference on Machine Learning (ICML), 2025</p>
+  </section>
+</Page>

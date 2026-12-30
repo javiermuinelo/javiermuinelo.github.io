@@ -1,5 +1,5 @@
 export const author = 'Javier Muinelo Monteagudo';
-export const bio = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.';
+export const bio = 'A small attempt to keep my brain employed.';
 
 export const dateFormat = new Intl.DateTimeFormat('en-GB', {
   day: 'numeric',
